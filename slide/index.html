@@ -1,0 +1,393 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>AI và vibe coding</title>
+<link rel="icon" href="/img/icon.png">
+<link rel="stylesheet" href="/fonts/fonts.css">
+<link rel="stylesheet" href="/slide/deck.css">
+<script type="module" src="/slide/deck.js"></script>
+</head>
+<body>
+<canvas id="scene" aria-hidden="true"></canvas>
+<main id="stage">
+
+<section data-shape="code" data-at="right">
+  <div class="col">
+    <img class="logo" src="/img/mindx.png" alt="MindX Tech &amp; AI School">
+    <h1 class="huge">AI và<br>vibe coding</h1>
+    <p>Hôm nay em kể ý tưởng, máy viết code, còn em làm chủ trang web của mình.</p>
+  </div>
+  <aside>Chào lớp. Kéo chuột vào hình 3D để xoay cho các em xem. Nói mục tiêu: cuối buổi mỗi em có một trang web chạy được. Khoảng 45 phút nói và chơi, 20 phút làm.</aside>
+</section>
+
+<section data-shape="phone" data-at="left">
+  <div class="col end">
+    <h2>Hôm nay em dùng AI chưa?</h2>
+    <ul class="list">
+      <li data-step="1">TikTok, YouTube chọn video tiếp theo cho em</li>
+      <li data-step="2">Điện thoại mở khoá bằng khuôn mặt</li>
+      <li data-step="3">Google Dịch đọc chữ trong ảnh</li>
+      <li data-step="4">Bản đồ báo đường nào đang tắc</li>
+    </ul>
+  </div>
+  <aside>Hỏi giơ tay trước khi bấm. Đa số sẽ nói chưa. Bấm từng ý để các em nhận ra mình dùng AI cả ngày. Hỏi thêm: còn chỗ nào nữa?</aside>
+</section>
+
+<section data-shape="question" data-at="right" data-bg="red">
+  <div class="col"><h1 class="huge">AI là gì?</h1></div>
+  <aside>Để 1 phút cho các em tự trả lời. Chưa sửa vội, ghi 2 đến 3 câu trả lời lên bảng để lát nữa so lại.</aside>
+</section>
+
+<section data-shape="neural" data-at="right">
+  <div class="col">
+    <h2>AI là phần mềm học từ ví dụ</h2>
+    <p>Nó làm những việc trước đây phải cần người suy nghĩ: nhìn, nghe, viết, vẽ, viết code.</p>
+    <p data-step="1">AI là viết tắt của <b lang="en">Artificial Intelligence</b>, trí tuệ nhân tạo.</p>
+  </div>
+  <aside>Hình bên cạnh là mạng nơ-ron: thông tin đi từ trái sang phải, qua rất nhiều mối nối. Khi học, máy chỉnh độ mạnh yếu của từng mối nối. Không cần nói sâu hơn với lớp 6, 7.</aside>
+</section>
+
+<section data-shape="cat" data-at="left">
+  <div class="col end">
+    <h2>Dạy máy nhận ra con mèo</h2>
+    <div class="pair">
+      <div><h3>Viết luật</h3><p>Có bốn chân, có râu, tai nhọn…</p><p data-step="1" class="mark">Mèo cuộn tròn giấu chân là máy chịu thua.</p></div>
+      <div data-step="2"><h3>Cho xem ví dụ</h3><p>Hàng triệu ảnh có mèo và không có mèo.</p><p class="mark">Máy tự tìm ra điểm giống nhau.</p></div>
+    </div>
+  </div>
+  <aside>Hỏi: em viết luật thế nào để máy nhận ra mèo? Mỗi luật các em đưa ra, thử tìm một con mèo làm hỏng luật đó (mèo mất chân, mèo Sphynx không lông, con chó có tai nhọn). Rồi mới bấm sang cách của AI.</aside>
+</section>
+
+<section data-shape="bars" data-at="right">
+  <div class="col">
+    <h2>Chatbot đoán chữ tiếp theo</h2>
+    <p class="big-quote">“Hôm nay trời rất …”</p>
+    <ol class="odds" data-step="1">
+      <li><b>nóng</b><span>46%</span></li><li><b>đẹp</b><span>31%</span></li><li><b>lạnh</b><span>15%</span></li><li><b>tím</b><span>8%</span></li>
+    </ol>
+    <p data-step="2">Chọn một chữ, rồi đoán chữ kế tiếp. Lặp lại rất nhanh thành cả bài văn, cả đoạn code.</p>
+    <small data-step="1">Các con số chỉ để minh hoạ.</small>
+  </div>
+  <aside>Cho cả lớp đoán chữ trước rồi mới bấm. Bốn cột 3D theo thứ tự từ trái sang phải là nóng, đẹp, lạnh, tím. Ý chính: AI không tra sẵn đáp án, nó đoán rất giỏi vì đã đọc rất nhiều.</aside>
+</section>
+
+<section data-shape="warning" data-at="left">
+  <div class="col end">
+    <h2>AI sai mà vẫn nói rất tự tin</h2>
+    <ul class="list">
+      <li data-step="1">Bịa ra sách, trang web, sự kiện không có thật</li>
+      <li data-step="2">Không biết chuyện mới xảy ra nếu không tra mạng</li>
+      <li data-step="3">Viết code nhìn đẹp nhưng chạy ra kết quả sai</li>
+    </ul>
+    <p data-step="4" class="mark">Nó chỉ đoán, nên em phải kiểm tra.</p>
+  </div>
+  <aside>Nối với slide trước: đoán giỏi vẫn là đoán. Hỏi các em đã bao giờ bị AI trả lời sai bài tập chưa.</aside>
+</section>
+
+<section data-shape="tunnel" data-at="center" data-spin="drift">
+  <div class="full">
+    <h2>Đố em: cái nào có AI?</h2>
+    <div class="cards four">
+      <button class="flip"><span class="front">Máy tính bỏ túi</span><span class="back"><b>Không</b>Cộng trừ theo luật cố định, không học gì cả.</span></button>
+      <button class="flip"><span class="front">Mở khoá bằng khuôn mặt</span><span class="back yes"><b>Có</b>Học từ rất nhiều khuôn mặt để nhận ra em.</span></button>
+      <button class="flip"><span class="front">Đèn giao thông hẹn giờ</span><span class="back"><b>Không</b>Hết giây thì đổi màu, ngày nào cũng vậy.</span></button>
+      <button class="flip"><span class="front">Gợi ý video tiếp theo</span><span class="back yes"><b>Có</b>Học từ những gì em xem và lướt qua.</span></button>
+    </div>
+    <p class="center">Bấm vào thẻ để lật.</p>
+  </div>
+  <aside>Cho lớp giơ tay Có hoặc Không cho từng thẻ rồi mới lật. Có loại đèn giao thông dùng camera và AI thật, em nào nói được thì khen.</aside>
+</section>
+
+<section data-shape="tunnel" data-at="center" data-spin="drift">
+  <div class="full">
+    <h2>Những hãng AI lớn và model mới</h2>
+    <table>
+      <thead><tr><th>Hãng</th><th>Em gọi nó là</th><th>Model mới</th><th>Nước</th></tr></thead>
+      <tbody>
+        <tr><td>OpenAI</td><td>ChatGPT</td><td>GPT-6.3 Astra</td><td>Mỹ</td></tr>
+        <tr><td>Anthropic</td><td>Claude</td><td>Opus 5.6, Sonnet 5.6</td><td>Mỹ</td></tr>
+        <tr><td>Google</td><td>Gemini</td><td>Gemini 4</td><td>Mỹ</td></tr>
+        <tr><td>Meta</td><td>Meta AI</td><td>Muse Spark 1.1</td><td>Mỹ</td></tr>
+        <tr><td>DeepSeek</td><td>DeepSeek</td><td>DeepSeek V4</td><td>Trung Quốc</td></tr>
+        <tr><td>xAI</td><td>Grok</td><td>Grok 4.5</td><td>Mỹ</td></tr>
+        <tr><td>Alibaba</td><td>Qwen</td><td>Qwen 3.8</td><td>Trung Quốc</td></tr>
+      </tbody>
+    </table>
+    <small>Tra ngày 26/12/2026. Model đổi gần như hằng tháng, tên mới có thể đã ra.</small>
+  </div>
+  <aside>Giải thích từ "model": app là cái vỏ em bấm vào, model là bộ não bên trong. Một app có thể đổi não nhiều lần trong năm. Trước buổi dạy nên tra lại tên model. Grok và Qwen là hai dòng ít chắc chắn nhất về bản mới nhất.</aside>
+</section>
+
+<section data-shape="bubble" data-at="right">
+  <div class="col">
+    <h2>GPT: đa năng nhất</h2>
+    <p class="sub">OpenAI, trong app ChatGPT</p>
+    <ul class="list">
+      <li data-step="1">Hỏi đáp, viết, lên ý tưởng, việc gì cũng làm khá</li>
+      <li data-step="2">Nói chuyện bằng giọng, nhìn qua camera</li>
+      <li data-step="3">Bản GPT-6.3 Astra mạnh về code và thiết kế hình ảnh</li>
+    </ul>
+    <p data-step="4" class="mark">Hợp khi em chưa biết nên bắt đầu từ đâu.</p>
+  </div>
+  <aside>GPT-6.3 Astra ra ngày 11/12/2026. "Đa năng nhất" là nhận xét chung về cách dùng, không phải kết quả một bài thi.</aside>
+</section>
+
+<section data-shape="terminal" data-at="left">
+  <div class="col end">
+    <h2>Claude: mạnh về code</h2>
+    <p class="sub">Anthropic</p>
+    <ul class="list">
+      <li data-step="1">Viết và sửa code, làm web, làm cảnh 3D</li>
+      <li data-step="2">Làm việc dài nhiều bước mà ít lạc hướng</li>
+      <li data-step="3">Đọc tài liệu dài rồi giải thích lại</li>
+    </ul>
+    <p data-step="4" class="mark">AI của lớp mình đang chạy bằng Claude.</p>
+  </div>
+  <aside>Opus 5.6 và Sonnet 5.6 ra ngày 21/12/2026. Web của lớp dùng Claude Sonnet 5.5, tên model hiện ngay trên đầu khung chat.</aside>
+</section>
+
+<section data-shape="eye" data-at="right">
+  <div class="col">
+    <h2>Gemini: giỏi nhìn và nghe</h2>
+    <p class="sub">Google</p>
+    <ul class="list">
+      <li data-step="1">Hiểu chữ, ảnh, âm thanh và video cùng lúc</li>
+      <li data-step="2">Tạo và sửa ảnh</li>
+      <li data-step="3">Đi cùng Gmail, Docs, YouTube, Android</li>
+    </ul>
+    <p data-step="4" class="mark">Hợp khi cần hiểu video, ảnh, bài giảng.</p>
+  </div>
+  <aside>Dòng Gemini 4 có nhiều cỡ: Argon, Carbon, Neon. Không cần nhớ tên, chỉ cần biết bản to thì giỏi và chậm hơn, bản nhỏ thì nhanh và rẻ hơn.</aside>
+</section>
+
+<section data-shape="unlocked" data-at="left">
+  <div class="col end">
+    <h2>DeepSeek: mở và rẻ</h2>
+    <p class="sub">DeepSeek, Trung Quốc</p>
+    <ul class="list">
+      <li data-step="1">Cho tải model về, ai có máy đủ mạnh cũng chạy được</li>
+      <li data-step="2">Khá mạnh về toán và code</li>
+      <li data-step="3">Giá rẻ nên nhiều nhóm nhỏ dùng để làm sản phẩm</li>
+    </ul>
+    <p data-step="4" class="mark">Hợp cho người muốn tự lắp AI riêng.</p>
+  </div>
+  <aside>Từ khoá cho em nào tò mò: "open weights", tức là công khai bộ não đã học xong. V4 Pro và V4 Flash ra ngày 24/4/2026.</aside>
+</section>
+
+<section data-shape="glasses" data-at="right">
+  <div class="col">
+    <h2>Muse: AI trong app của Meta</h2>
+    <p class="sub">Meta, công ty của Facebook và Instagram</p>
+    <ul class="list">
+      <li data-step="1">Là bộ não của trợ lý Meta AI</li>
+      <li data-step="2">Hiểu ảnh em chụp, trả lời ngay trong app</li>
+      <li data-step="3">Có Muse Image để tạo ảnh</li>
+    </ul>
+    <p data-step="4" class="mark">Hợp để hỏi nhanh về thứ em đang nhìn thấy.</p>
+  </div>
+  <aside>Muse Spark ra tháng 4/2026, bản 1.1 ra tháng 7/2026. Hình 3D là chiếc kính: Meta cũng đưa trợ lý AI của họ lên kính thông minh.</aside>
+</section>
+
+<section data-shape="tunnel" data-at="center" data-spin="drift">
+  <div class="full">
+    <h2>Việc này thì hỏi AI nào?</h2>
+    <div class="cards three">
+      <button class="flip"><span class="front">Làm game bằng code</span><span class="back"><b>Claude, GPT</b>Hai cái tên mạnh nhất về code lúc này.</span></button>
+      <button class="flip"><span class="front">Tóm tắt một video</span><span class="back"><b>Gemini</b>Đọc được cả hình lẫn tiếng trong video.</span></button>
+      <button class="flip"><span class="front">Luyện nói tiếng Anh</span><span class="back"><b>GPT</b>Trò chuyện bằng giọng nói rất tự nhiên.</span></button>
+      <button class="flip"><span class="front">Cài AI lên máy riêng</span><span class="back"><b>DeepSeek</b>Cho tải model về dùng.</span></button>
+      <button class="flip"><span class="front">Hỏi ngay trong app của Meta</span><span class="back"><b>Muse</b>Có sẵn trong Meta AI.</span></button>
+      <button class="flip"><span class="front">Bài kiểm tra trên lớp</span><span class="back yes"><b>Chính em</b>Cái này không hỏi AI nào hết.</span></button>
+    </div>
+    <p class="center">Không có AI giỏi nhất mãi mãi. Thử cùng một câu ở hai nơi rồi so.</p>
+  </div>
+  <aside>Đây là gợi ý, không phải bảng xếp hạng. Các AI đều làm được phần lớn việc của nhau.</aside>
+</section>
+
+<section data-shape="bubble" data-at="right" data-bg="red">
+  <div class="col"><h1 class="huge">Vibe coding là gì?</h1></div>
+  <aside>Hỏi xem có em nào nghe từ này chưa. Từ do Andrej Karpathy, một nhà nghiên cứu AI, đặt ra tháng 2/2025.</aside>
+</section>
+
+<section data-shape="browser" data-at="right">
+  <div class="col">
+    <h2>Em kể ý tưởng, AI viết code</h2>
+    <p class="say">Làm trang giới thiệu quán trà sữa Mèo Mập, màu xanh bạc hà, có menu và nút Đặt hàng.</p>
+    <p data-step="1">AI viết code. Em bấm chạy, xem, rồi nói tiếp chỗ cần đổi.</p>
+    <p data-step="2" class="mark">Lúc này em lập trình bằng tiếng Việt.</p>
+  </div>
+  <aside>Nên làm thật ngay tại đây: mở web của lớp, dán đúng câu này, cho cả lớp xem trang web hiện ra. Mất khoảng một phút.</aside>
+</section>
+
+<section data-shape="code" data-at="center" data-scale="0.72">
+  <div class="sides">
+    <div><h2>Tự gõ code</h2><ul class="list"><li>Hiểu từng dòng</li><li>Chậm, dễ sai dấu câu</li><li>Sửa được mọi thứ</li></ul></div>
+    <div data-step="1"><h2>Vibe coding</h2><ul class="list"><li>Nhanh, thấy kết quả ngay</li><li>Dễ có lỗi mà không biết</li><li>Kẹt khi AI cũng bó tay</li></ul></div>
+  </div>
+  <p class="foot mark" data-step="2">Người giỏi dùng cả hai.</p>
+  <aside>Đừng nói cách nào hơn. Vibe hợp để thử ý tưởng. Hiểu code giúp đi được xa. Câu này dẫn sang câu hỏi lớn tiếp theo.</aside>
+</section>
+
+<section data-shape="question" data-at="right" data-bg="red">
+  <div class="col"><h1 class="huge">Có AI rồi, học code làm gì?</h1></div>
+  <aside>Câu quan trọng nhất buổi. Chia lớp hai phe tranh luận 3 phút: "không cần học nữa" và "vẫn phải học".</aside>
+</section>
+
+<section data-shape="bug" data-at="right">
+  <div class="col">
+    <h2>Bắt lỗi của AI</h2>
+    <p>Ô nhập giá: trà sữa 20000, trân châu 5000.</p>
+    <pre><code>let tra = oTra.value;
+let them = oThem.value;
+tong.textContent = <mark>tra + them</mark>;</code></pre>
+    <p class="result" data-step="1">Khách phải trả <b>200005000 đồng</b></p>
+    <p data-step="2">Ô nhập trả về chữ, nên máy ghép hai chữ lại. Phải đổi sang số:</p>
+    <pre data-step="2"><code>Number(tra) + Number(them)  <i>// 25000</i></code></pre>
+  </div>
+  <aside>Cho lớp đoán kết quả trước khi bấm. Code này chạy không báo lỗi gì, nên ai không hiểu code sẽ không biết vì sao tiền sai. Đây là câu trả lời cho phe "không cần học".</aside>
+</section>
+
+<section data-shape="wheel" data-at="left" data-spin="steer">
+  <div class="col end">
+    <h2>AI là động cơ, em cầm lái</h2>
+    <ul class="list">
+      <li data-step="1">Biết code thì thấy được chỗ AI làm sai</li>
+      <li data-step="2">Ra yêu cầu đúng thứ mình cần</li>
+      <li data-step="3">Tự sửa được khi AI bó tay</li>
+      <li data-step="4">Rèn cách chia việc khó thành việc nhỏ</li>
+    </ul>
+  </div>
+  <aside>So sánh: có máy tính bỏ túi rồi vẫn học toán, vì phải biết bấm phép tính nào. Có Google Dịch rồi vẫn học tiếng Anh.</aside>
+</section>
+
+<section data-shape="stairs" data-at="right" data-spin="stairs" data-build>
+  <div class="col">
+    <h2>6 bước vibe ra một trang web</h2>
+    <ol class="steps">
+      <li data-step="1"><b>Ý tưởng</b>Web cho ai, để làm gì?</li>
+      <li data-step="2"><b>Mô tả</b>Kể rõ cho AI bằng tiếng Việt</li>
+      <li data-step="3"><b>Chạy thử</b>Bấm hết các nút xem sao</li>
+      <li data-step="4"><b>Soi lỗi</b>Ghi lại chỗ sai, chỗ xấu</li>
+      <li data-step="5"><b>Sửa từng chút</b>Mỗi lần nhắn một thay đổi</li>
+      <li data-step="6"><b>Khoe</b>Cho bạn dùng thử, nghe góp ý</li>
+    </ol>
+  </div>
+  <aside>Mỗi lần bấm, một bậc thang sáng lên. Bước 3 đến 5 lặp nhiều lần, có slide riêng phía sau.</aside>
+</section>
+
+<section data-shape="target" data-at="right">
+  <div class="col">
+    <h2>Mô tả càng rõ, web càng trúng</h2>
+    <p class="say bad">Làm cho em cái web đẹp đẹp.</p>
+    <p class="say" data-step="1"><mark>Làm trang đố vui về động vật</mark> <mark data-step="2">cho em trai lớp 2.</mark> <mark data-step="3">Có 5 câu, mỗi câu 3 đáp án, tính điểm ở cuối.</mark> <mark data-step="4">Chữ to, màu vàng, chọn đúng thì có pháo giấy.</mark></p>
+    <ul class="formula"><li data-step="1">Làm gì</li><li data-step="2">Cho ai</li><li data-step="3">Có gì</li><li data-step="4">Trông thế nào</li></ul>
+  </div>
+  <aside>Hỏi: câu đầu, AI phải tự đoán những gì? Sau đó bấm từng phần. Cho 2 em đứng lên nói thử một câu đủ bốn phần cho web của mình.</aside>
+</section>
+
+<section data-shape="loop" data-at="left" data-spin="roll">
+  <div class="col end">
+    <h2>Chạy, soi, sửa, rồi lại chạy</h2>
+    <p class="say bad">Hỏng rồi, sửa đi.</p>
+    <p class="say" data-step="1">Bấm nút Đặt hàng thì không có gì xảy ra. Em muốn hiện chữ “Cảm ơn bạn”.</p>
+    <p data-step="2" class="mark">Nói: em làm gì, thấy gì, muốn gì.</p>
+    <p data-step="3">Khó tả bằng lời thì chụp màn hình rồi dán vào chat.</p>
+  </div>
+  <aside>Mỗi lần chỉ sửa một thứ, để biết thay đổi nào làm hỏng. Nhắc các em mỗi tin nhắn mất một lượt, nên viết cho rõ ngay từ đầu.</aside>
+</section>
+
+<section data-shape="shield" data-at="right">
+  <div class="col">
+    <h2>Chơi với AI cho an toàn</h2>
+    <ul class="list">
+      <li data-step="1">Không gửi mật khẩu, số điện thoại, địa chỉ nhà</li>
+      <li data-step="2">Không gửi ảnh người khác khi chưa hỏi họ</li>
+      <li data-step="3">Dùng AI làm bài thì nói thật với thầy cô</li>
+      <li data-step="4">App AI có giới hạn tuổi, hỏi bố mẹ trước khi đăng ký</li>
+      <li data-step="5">Chuyện buồn, chuyện khó nói: tìm người thật</li>
+    </ul>
+  </div>
+  <aside>Giới hạn tuổi khác nhau theo từng app và có thể đổi, nên chỉ nói nguyên tắc: xem điều khoản cùng bố mẹ. Web của lớp do thầy cô cấp tài khoản.</aside>
+</section>
+
+<section data-shape="robot" data-at="right" data-bg="red">
+  <div class="col"><h1 class="huge">AI rồi sẽ đi đến đâu?</h1></div>
+  <aside>Hỏi: năm 2036 em học xong đại học, AI làm được gì? Lấy vài câu trả lời rồi mới sang slide sau.</aside>
+</section>
+
+<section data-shape="rocket" data-at="left" data-spin="fly">
+  <div class="col end">
+    <h2>Tương lai của AI</h2>
+    <ul class="list pairs">
+      <li data-step="1"><b>Tự làm việc nhiều bước</b>Giao một mục tiêu, nó tự chia việc và làm. Đang có rồi.</li>
+      <li data-step="2"><b>Nhìn và nói chuyện như người</b>Qua camera, qua kính. Đang có, còn vụng.</li>
+      <li data-step="3"><b>Bước ra đời thật</b>Robot, xe tự lái, phòng thí nghiệm. Mới bắt đầu.</li>
+      <li data-step="4"><b>Thông minh hơn người ở mọi việc?</b>Chưa ai biết chắc. Các nhà khoa học còn cãi nhau.</li>
+    </ul>
+  </div>
+  <aside>Nói rõ đâu là chuyện đang có, đâu là dự đoán. Đừng hứa hẹn cũng đừng doạ. Từ khoá cho em tò mò: ý đầu là "agent", ý cuối là "AGI".</aside>
+</section>
+
+<section data-shape="wheel" data-at="right" data-spin="steer">
+  <div class="col">
+    <h2>Còn em thì sao?</h2>
+    <p>Có việc sẽ mất, có việc mới sinh ra. Những thứ này thì lúc nào cũng cần:</p>
+    <ul class="list">
+      <li data-step="1">Biết đặt câu hỏi hay</li>
+      <li data-step="2">Biết kiểm tra đúng sai</li>
+      <li data-step="3">Có ý tưởng của riêng mình</li>
+      <li data-step="4">Hiểu và quan tâm người khác</li>
+    </ul>
+  </div>
+  <aside>Hỏi từng em: trong bốn thứ này, em mạnh cái nào nhất? Vibe coding hôm nay luyện cả bốn.</aside>
+</section>
+
+<section data-shape="tunnel" data-at="center" data-spin="drift">
+  <div class="full">
+    <h2>Ba câu trước khi vào làm</h2>
+    <div class="cards three tall">
+      <button class="flip"><span class="front">Vì sao AI có thể nói sai mà vẫn tự tin?</span><span class="back"><b>Vì nó đoán</b>Nó chọn chữ hợp nhất, không tự biết đúng hay sai.</span></button>
+      <button class="flip"><span class="front">Một câu mô tả tốt có bốn phần nào?</span><span class="back"><b>Làm gì, cho ai, có gì, trông thế nào</b></span></button>
+      <button class="flip"><span class="front">Web bị lỗi, em nhắn AI thế nào?</span><span class="back"><b>Em làm gì, thấy gì, muốn gì</b>Kèm ảnh chụp màn hình càng tốt.</span></button>
+    </div>
+  </div>
+  <aside>Mời ba em khác nhau trả lời trước khi lật thẻ.</aside>
+</section>
+
+<section data-shape="clock" data-at="right">
+  <div class="col">
+    <h2>Đến lượt em: 20 phút</h2>
+    <ul class="list">
+      <li>Trang giới thiệu bản thân hoặc thú cưng</li>
+      <li>Trò chơi bấm nhanh, đố vui, vòng quay</li>
+      <li>Công cụ em cần thật: chia tiền, đếm ngày thi</li>
+    </ul>
+    <div class="timer"><output id="timer">20:00</output><button id="timer-go">Bắt đầu</button><button id="timer-reset">Đặt lại</button></div>
+    <p>Xong thì đổi máy, bấm thử web của bạn bên cạnh và tìm một lỗi.</p>
+  </div>
+  <aside>Để nguyên slide này trên màn chiếu trong lúc các em làm. Phút thứ 10 nhắc cả lớp chạy thử. 5 phút cuối cho 2 đến 3 em khoe.</aside>
+</section>
+
+</main>
+
+<nav id="nav" aria-label="Điều khiển slide">
+  <button id="prev" aria-label="Slide trước">←</button>
+  <span id="where"></span>
+  <button id="next" aria-label="Slide sau">→</button>
+  <button id="motion">Tắt chuyển động</button>
+  <button id="full">Toàn màn hình</button>
+  <button id="notes">Ghi chú</button>
+</nav>
+
+<div id="desk" hidden>
+  <div class="desk-top"><strong id="desk-clock">00:00</strong><span id="desk-where"></span></div>
+  <h1 id="desk-title"></h1>
+  <p id="desk-note"></p>
+  <p id="desk-next"></p>
+  <div class="desk-nav"><button id="desk-prev">Trước</button><button id="desk-go">Tiếp</button></div>
+</div>
+</body>
+</html>
