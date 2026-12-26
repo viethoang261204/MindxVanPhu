@@ -318,7 +318,8 @@ export async function createApp(cfg) {
     const data = await readFile(target).catch(() => { throw new HttpError(404, 'Không tìm thấy'); });
     res.writeHead(200, {
       'content-type': type,
-      'cache-control': pathname.startsWith('/fonts/') && type === 'font/woff2' ? 'public, max-age=31536000, immutable' : 'no-cache',
+      'cache-control': pathname.startsWith('/fonts/') && type === 'font/woff2' ? 'public, max-age=31536000, immutable'
+        : pathname === '/three.js' ? 'public, max-age=604800' : 'no-cache',
       'content-security-policy': pathname === '/preview.html' ? PREVIEW_CSP : APP_CSP,
     });
     res.end(data);

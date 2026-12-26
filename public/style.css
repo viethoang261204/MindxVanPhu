@@ -32,7 +32,11 @@ input:focus, textarea:focus { outline: none; border-color: #fff; }
 .poster { background: var(--red); position: relative; overflow: hidden; padding: 48px; display: flex; flex-direction: column; justify-content: space-between; gap: 32px; }
 .poster h1 { font-size: clamp(32px, 3.9vw, 60px); font-weight: 800; letter-spacing: -.01em; }
 .poster .mindx { width: 240px; }
-.strokes { flex: 1; min-height: 0; width: 100%; max-height: 56vh; }
+.poster > :not(canvas) { position: relative; pointer-events: none; }
+#poster-3d { position: absolute; inset: 0; width: 100%; height: 100%; cursor: grab; touch-action: pan-y; filter: drop-shadow(14px 26px 20px rgb(70 0 4 / .45)); }
+#poster-3d:active { cursor: grabbing; }
+.mark { flex: 1 1 0; min-height: 0; }
+.strokes { width: 100%; height: 100%; }
 .strokes path { stroke-dasharray: 1; animation: draw .9s cubic-bezier(.6, 0, .2, 1) backwards; }
 .strokes path:nth-child(2) { animation-delay: .1s; }
 .strokes path:nth-child(3) { animation-delay: .35s; }
@@ -176,7 +180,7 @@ td small { display: block; color: var(--muted); }
   .login { grid-template-columns: 1fr; grid-template-rows: auto 1fr; }
   .poster { padding: 24px; gap: 24px; }
   .poster .mindx { width: 128px; }
-  .strokes { position: absolute; width: 130px; height: 72px; right: 20px; top: 22px; flex: none; }
+  .poster > .mark { position: absolute; width: 150px; height: 92px; right: 16px; top: 12px; }
   .poster h1 { font-size: 30px; }
   .side { position: fixed; inset: 0 auto 0 0; z-index: 3; transform: translateX(-100%); visibility: hidden; transition: transform .2s, visibility .2s; }
   .side.open { transform: none; visibility: visible; }

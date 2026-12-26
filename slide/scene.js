@@ -1,4 +1,4 @@
-import * as T from '/slide/three.js';
+import * as T from '/three.js';
 import { shape, COUNT } from '/slide/shapes.js';
 
 const FLY = 1.15; // giây để bay từ hình này sang hình khác

@@ -39,6 +39,20 @@ function showLogin() {
   $('issued-list').textContent = '';
   $('app').hidden = true;
   $('login').hidden = false;
+  drawPoster();
+}
+
+let stopPoster = null;
+async function drawPoster() {
+  if (stopPoster) return;
+  stopPoster = () => {};
+  try {
+    const { startPoster } = await import('/poster.js');
+    const stop = startPoster($('poster-3d'), $('mark'));
+    if ($('login').hidden) stop(); else stopPoster = stop;
+  } catch {
+    document.querySelector('.strokes').removeAttribute('hidden');
+  }
 }
 
 function showApp({ user, chats, model }) {
@@ -48,6 +62,8 @@ function showApp({ user, chats, model }) {
   $('me-name').textContent = user.name;
   $('open-admin').hidden = user.role !== 'admin';
   $('login').hidden = true;
+  stopPoster?.();
+  stopPoster = null;
   $('app').hidden = false;
   toggleAdmin(false);
   newChat();
