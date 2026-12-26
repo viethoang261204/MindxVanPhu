@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, interactive-widget=resizes-content">
+<meta name="theme-color" content="#0B0B0C">
+<title>AI MindX Văn Phú</title>
+<link rel="icon" href="/img/icon.png">
+<link rel="stylesheet" href="/fonts/fonts.css">
+<link rel="stylesheet" href="/style.css">
+<script type="module" src="/app.js"></script>
+</head>
+<body>
+
+<main id="login" class="login" hidden>
+  <section class="poster">
+    <img class="mindx" src="/img/mindx.png" alt="MindX Tech &amp; AI School">
+    <svg class="strokes" viewBox="0 0 720 400" aria-hidden="true" fill="none" stroke-width="40" stroke-linecap="round" stroke-linejoin="round">
+      <path pathLength="1" stroke="#0B0B0C" d="M160 40 L30 200 L160 360"/>
+      <path pathLength="1" stroke="#fff" d="M240 40 L110 200 L240 360"/>
+      <path pathLength="1" stroke="#0B0B0C" d="M425 30 L295 370"/>
+      <path pathLength="1" stroke="#fff" d="M480 40 L610 200 L480 360"/>
+      <path pathLength="1" stroke="#0B0B0C" d="M560 40 L690 200 L560 360"/>
+    </svg>
+    <h1>Kể ý tưởng,<br>nhận code chạy được.</h1>
+  </section>
+  <section class="gate">
+    <form id="login-form">
+      <img class="lockup" src="/img/van-phu.png" alt="MindX Tech &amp; AI School, Văn Phú">
+      <label>Tên đăng nhập<input name="username" autocomplete="username" autocapitalize="none" spellcheck="false" required></label>
+      <label>Mật khẩu<input name="password" type="password" autocomplete="current-password" required></label>
+      <p class="error" id="login-error" role="alert"></p>
+      <button class="primary">Đăng nhập</button>
+    </form>
+  </section>
+</main>
+
+<div id="app" class="app" hidden>
+  <aside id="side" class="side">
+    <img class="lockup" src="/img/van-phu.png" alt="MindX Tech &amp; AI School, Văn Phú">
+    <button id="new-chat" class="primary">Chat mới</button>
+    <nav id="chats" aria-label="Các đoạn chat"></nav>
+    <button id="open-admin" class="quiet" hidden>Quản lý học sinh</button>
+    <div class="me"><span id="me-name"></span><button id="logout" class="link">Đăng xuất</button></div>
+  </aside>
+  <button id="scrim" class="scrim" aria-label="Đóng danh sách chat"></button>
+
+  <section id="chat" class="chat">
+    <header>
+      <button id="menu" class="quiet" aria-label="Mở danh sách chat">☰</button>
+      <div class="now"><h1 id="chat-title">Chat mới</h1><span id="model" class="model" title="Model AI đang trả lời em"></span></div>
+      <div id="meter" class="meter"><span id="meter-bars" class="bars" aria-hidden="true"></span><span id="meter-text"></span></div>
+    </header>
+    <div id="log" class="log">
+      <div id="empty" class="empty">
+        <img src="/img/icon.png" alt="" width="88" height="88">
+        <h2>Hôm nay mình vibe gì?</h2>
+        <p>Kể thứ em muốn làm, dán ảnh mẫu, file Excel hoặc code đang lỗi vào. Mình chỉ trả lời về lập trình, hỏi chuyện khác vẫn mất lượt.</p>
+        <div id="starters" class="starters"></div>
+      </div>
+      <div id="messages" class="messages"></div>
+    </div>
+    <form id="composer" class="composer">
+      <p id="attach-note" class="error" role="alert"></p>
+      <div id="tray" class="tray" hidden></div>
+      <input id="file" type="file" multiple hidden accept="image/*,.xlsx,.docx,.csv,.tsv,.txt,.json,.md,.html,.css,.js,.ts,.py,.java,.c,.cpp,.cs,.php,.sql,.xml,.lua">
+      <button type="button" id="attach" class="quiet" title="Thêm ảnh hoặc file dữ liệu" aria-label="Thêm ảnh hoặc file dữ liệu">+</button>
+      <textarea id="input" rows="1" maxlength="12000" placeholder="Kể ý tưởng, dán ảnh" aria-label="Tin nhắn"></textarea>
+      <button class="primary" id="send">Gửi</button>
+    </form>
+  </section>
+
+  <section id="preview" class="preview" hidden aria-label="Chạy thử">
+    <header><h2>Chạy thử</h2><button id="preview-tab" class="quiet">Mở tab mới</button><button id="preview-reload" class="quiet">Chạy lại</button><button id="preview-close" class="quiet">Đóng</button></header>
+    <div id="preview-frame"></div>
+  </section>
+
+  <section id="admin" class="admin" hidden>
+    <header><h1>Quản lý học sinh</h1><button id="close-admin" class="quiet">Về trang chat</button></header>
+    <form id="add-form">
+      <label for="add-list">Thêm học sinh, mỗi dòng một em: <code>tên đăng nhập, họ tên</code></label>
+      <textarea id="add-list" rows="4" placeholder="an.nguyen, Nguyễn Văn An" required></textarea>
+      <button class="primary">Tạo tài khoản</button>
+    </form>
+    <p id="admin-error" class="error" role="alert"></p>
+    <div id="issued" class="issued" hidden>
+      <p>Chép mật khẩu ngay, đóng trang là không xem lại được.</p>
+      <pre id="issued-list"></pre>
+      <button id="issued-copy" class="quiet">Chép danh sách</button>
+    </div>
+    <div class="table"><table>
+      <thead><tr><th>Học sinh</th><th>Đã dùng</th><th>Hỏi lạc đề</th><th></th></tr></thead>
+      <tbody id="students"></tbody>
+    </table></div>
+  </section>
+</div>
+</body>
+</html>

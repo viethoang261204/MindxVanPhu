@@ -1,0 +1,27 @@
+services:
+  - type: web
+    name: mindx-van-phu
+    runtime: node
+    plan: free
+    buildCommand: npm ci
+    startCommand: npm start
+    healthCheckPath: /
+    envVars:
+      - key: NODE_VERSION
+        value: "24"
+      - key: HTTPS
+        value: "1"
+      - key: AI_BASE_URL
+        value: https://ttmapi.site
+      - key: AI_MODEL
+        value: claude-sonnet-5-5
+      - key: MESSAGE_LIMIT
+        value: "40"
+      - key: SEED_STUDENTS
+        value: "20"
+      - key: AI_API_KEY
+        sync: false
+      - key: ADMIN_PASSWORD
+        sync: false
+      - key: SEED_PASSWORD
+        sync: false

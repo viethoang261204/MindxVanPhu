@@ -1,0 +1,15 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>Chạy thử</title>
+<script>
+// Hỏi trang chat xin code rồi tự vẽ lại thành trang đó. Bấm F5 cũng hỏi lại, nên tab mới không bị trắng.
+const host = window.opener || parent;
+const late = setTimeout(() => { document.body.textContent = 'Trang này cần đoạn chat đang mở. Quay lại đoạn chat rồi bấm "Mở tab mới" lần nữa nhé.'; }, 4000);
+addEventListener('message', (e) => {
+  if (e.source !== host || typeof e.data !== 'string') return;
+  clearTimeout(late);
+  document.open(); document.write(e.data); document.close();
+}, { once: true });
+host.postMessage('preview-ready', '*');
+</script>
+<body>
