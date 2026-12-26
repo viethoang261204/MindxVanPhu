@@ -28,7 +28,8 @@ mark[data-step] { transform: none; }
 .huge { font-size: 128px; }
 h2 { font-size: 72px; }
 h3 { font-size: 40px; margin-bottom: 12px; }
-.logo { width: 270px; height: auto; margin-bottom: 20px; }
+/* Logo cơ sở ở góc mọi slide; lót đen để không chìm vào nền đỏ hay que 3D bay phía sau */
+#brand { position: fixed; top: calc(14px * var(--k)); right: calc(14px * var(--k)); width: calc(184px * var(--k)); height: auto; padding: calc(14px * var(--k)); border-radius: calc(18px * var(--k)); background: var(--black); pointer-events: none; }
 .sub { color: var(--soft); margin-top: -18px; }
 small { font-size: 24px; color: var(--soft); }
 .list { list-style: none; display: grid; gap: 20px; }
