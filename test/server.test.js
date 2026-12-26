@@ -157,7 +157,7 @@ test('file tĩnh không lộ mã nguồn hay .env', async () => {
 
 test('slide chỉ mở cho giáo viên', async () => {
   const { cookie } = await student();
-  for (const path of ['/slide', '/slide/', '/slide/deck.js', '/slide/index.html']) {
+  for (const path of ['/slide', '/slide/', '/slide/deck.js', '/slide/img/gpt.svg', '/slide/index.html']) {
     for (const who of ['', cookie]) {
       const res = await fetch(base + path, { headers: { cookie: who }, redirect: 'manual' });
       assert.equal(res.status, 302, path);

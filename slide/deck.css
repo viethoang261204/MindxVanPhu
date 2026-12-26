@@ -66,6 +66,8 @@ p.mark { padding: 18px 26px; background: var(--red); border-radius: 16px; align-
 table { border-collapse: collapse; background: rgb(11 11 12 / .86); }
 th { text-align: left; font-weight: 400; font-size: 26px; color: var(--soft); padding: 0 24px 12px; }
 td { padding: 13px 24px; border-top: 2px solid var(--line); }
+td img { width: 40px; height: 40px; margin-right: 16px; vertical-align: -8px; }
+.maker { width: 104px; height: 104px; }
 td:first-child { font: 700 38px/1.2 'Exo 2', sans-serif; }
 
 .say { background: var(--text); color: var(--black); border-radius: 30px 30px 30px 6px; padding: 26px 34px; }

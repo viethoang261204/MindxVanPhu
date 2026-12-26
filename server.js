@@ -11,7 +11,7 @@ const PUBLIC = join(ROOT, 'public');
 const SLIDE = join(ROOT, 'slide');
 const TYPES = {
   '.html': 'text/html; charset=utf-8', '.js': 'text/javascript; charset=utf-8', '.css': 'text/css; charset=utf-8',
-  '.png': 'image/png', '.woff2': 'font/woff2',
+  '.png': 'image/png', '.svg': 'image/svg+xml', '.woff2': 'font/woff2',
 };
 const APP_CSP = "default-src 'self'; img-src 'self' blob:; frame-ancestors 'none'; base-uri 'none'; form-action 'self'; object-src 'none'";
 // Code của học sinh chạy ở origin rỗng: không đọc được cookie hay gọi API bằng tài khoản đang đăng nhập.
